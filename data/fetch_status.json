@@ -1,0 +1,9 @@
+{
+  "asof": "2026-12-09",
+  "prices_tickers": 16,
+  "analyst_snapshots": 16,
+  "fundamental_snapshots": 16,
+  "errors": [],
+  "source": "Yahoo Finance via yfinance; as-of ingestion date, not publication date",
+  "warning": "Forward P/E and analyst consensus are unverified vendor snapshots; dilution missing."
+}
