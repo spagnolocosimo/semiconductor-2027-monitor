@@ -1,7 +1,7 @@
 {
-  "asof": "2026-12-25",
+  "asof": "2026-12-26",
   "prices_tickers": 16,
-  "analyst_snapshots": 0,
+  "analyst_snapshots": 16,
   "fundamental_snapshots": 16,
   "errors": [],
   "source": "Yahoo Finance via yfinance; as-of ingestion date, not publication date",
